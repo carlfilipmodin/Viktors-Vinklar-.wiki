@@ -1,0 +1,1 @@
+"adduser" (useradd för scripts) - skapar en användare, skrivs som adduser <namn på ny användare> "addgroup" - skapar en ny grupp, skrivs som addgroup "deluser" - raderar en användare, skrivs som deluser
